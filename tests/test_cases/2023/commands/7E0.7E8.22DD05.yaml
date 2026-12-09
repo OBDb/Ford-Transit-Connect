@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22DD05
+test_cases:
+- expected_values:
+    TRANSITC_EXT_TEMP: 10
+  response: 7E80462DD0532
+- expected_values:
+    TRANSITC_EXT_TEMP: 11
+  response: 7E80462DD0533
+- expected_values:
+    TRANSITC_EXT_TEMP: 12
+  response: 7E80462DD0534
