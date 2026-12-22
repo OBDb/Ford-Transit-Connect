@@ -1,8 +1,8 @@
 command_id: 726.72E.224028
 test_cases:
 - expected_values:
-    TRANSITC_12V_SOC: 68
-  response: '72E0462402844'
+    TRANSITC_12V_SOC: 60
+  response: 72E046240283C
 - expected_values:
     TRANSITC_12V_SOC: 81
   response: '72E0462402851'

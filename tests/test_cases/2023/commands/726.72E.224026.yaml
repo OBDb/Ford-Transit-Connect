@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TRANSITC_NORM_CUM_DCHG_BAT_OFF: 6.5
   response: '72E056240260041'
+- expected_values:
+    TRANSITC_NORM_CUM_DCHG_BAT_OFF: 8
+  response: '72E056240260050'

@@ -4,6 +4,9 @@ test_cases:
     TRANSITC_BAT_QUIESCENT: 39
   response: 72E05624025081E
 - expected_values:
+    TRANSITC_BAT_QUIESCENT: 40
+  response: '72E056240250820'
+- expected_values:
     TRANSITC_BAT_QUIESCENT: 46
   response: 72E05624025082C
 - expected_values:

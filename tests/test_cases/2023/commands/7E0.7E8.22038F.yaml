@@ -4,11 +4,11 @@ test_cases:
     TRANSITC_ECT: 13.5625
   response: 7E80562038F0364
 - expected_values:
-    TRANSITC_ECT: 75.96875
-  response: 7E80562038F12FE
+    TRANSITC_ECT: 24.0625
+  response: 7E80562038F0604
 - expected_values:
-    TRANSITC_ECT: 88.0625
-  response: 7E80562038F1604
+    TRANSITC_ECT: 27.96875
+  response: 7E80562038F06FE
 - expected_values:
     TRANSITC_ECT: 100.35938
   response: 7E80562038F1917

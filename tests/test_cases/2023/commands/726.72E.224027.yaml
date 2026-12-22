@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TRANSITC_12V_AGE: 5280
   response: 72E0562402700DC
+- expected_values:
+    TRANSITC_12V_AGE: 6576
+  response: '72E056240270112'
