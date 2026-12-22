@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     TRANSITC_APP1_V: 1.8457
   response: '7E8056209140762'
+- expected_values:
+    TRANSITC_APP1_V: 1.93359
+  response: 7E80562091407BC
+- expected_values:
+    TRANSITC_APP1_V: 1.98242
+  response: 7E80562091407EE
