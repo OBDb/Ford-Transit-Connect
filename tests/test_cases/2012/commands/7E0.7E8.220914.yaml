@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    TRANSITC_APP1_V: 0.77148
+  response: '7E8056209140316'
+- expected_values:
+    TRANSITC_APP1_V: 1.57227
+  response: 7E805620914064A
+- expected_values:
+    TRANSITC_APP1_V: 1.80176
+  response: '7E8056209140735'
+- expected_values:
+    TRANSITC_APP1_V: 1.8457
+  response: '7E8056209140762'
