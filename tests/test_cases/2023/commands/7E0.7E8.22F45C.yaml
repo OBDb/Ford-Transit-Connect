@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F45C
 test_cases:
 - expected_values:
-    TRANSITC_EOT_F45C: 13
-  response: 7E80462F45C35
+    TRANSITC_EOT_F45C: 9
+  response: 7E80462F45C31
 - expected_values:
     TRANSITC_EOT_F45C: 100
   response: 7E80462F45C8C

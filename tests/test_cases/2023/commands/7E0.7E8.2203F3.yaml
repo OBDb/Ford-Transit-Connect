@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2203F3
 test_cases:
 - expected_values:
-    TRANSITC_SUMP_OIL_T_MEAS: 13
-  response: 7E8046203F335
+    TRANSITC_SUMP_OIL_T_MEAS: 9
+  response: 7E8046203F331
 - expected_values:
     TRANSITC_SUMP_OIL_T_MEAS: 100
   response: 7E8046203F38C

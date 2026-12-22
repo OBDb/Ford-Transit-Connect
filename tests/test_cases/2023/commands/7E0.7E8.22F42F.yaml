@@ -4,5 +4,5 @@ test_cases:
     TRANSITC_FLI_7E0_7E0: 29.80392
   response: 7E80462F42F4C
 - expected_values:
-    TRANSITC_FLI_7E0_7E0: 55.68627
-  response: 7E80462F42F8E
+    TRANSITC_FLI_7E0_7E0: 78.03922
+  response: 7E80462F42FC7
